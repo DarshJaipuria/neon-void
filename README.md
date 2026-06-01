@@ -1,5 +1,5 @@
 # Neon Void 🚀
-**Harvard CS50x Scratch Project** | [Play the Game Here](https://scratch.mit.edu/projects/1326998112)
+**Harvard CS50x Scratch Project** | [Play the Game Here](https://scratch.mit.edu/projects/1326998112) OR [On My Website](https://darshjaipuria.vercel.app/projects/neon-void) 
 
 ## Overview
 Neon Void is a fast-paced, object-oriented 2D arcade space shooter. I built this custom game engine from scratch, focusing on state machine logic, memory management, and advanced mathematical rendering techniques bypassing standard engine constraints.
